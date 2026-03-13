@@ -1,0 +1,82 @@
+@media (min-width: 768px) {
+    .header {
+        height: 126px;
+        padding: 0 25px;
+    }
+    .logo {
+        width: 66px;
+        height: 66px;
+    }
+    .mobile-nav {
+        padding: 15px 25px;
+    }
+    .banner {
+        background-size: 100%;
+    }
+    .slider__arrow {
+        display: block;
+    }
+    
+    .slider__header {
+        justify-content: space-between;
+    }
+    .section {
+        padding: 0 81px;
+    }
+    .card {
+        aspect-ratio: 2 / 1;
+    }
+    .card__image {
+        width: 50%;
+    }
+    .card__text-block {
+        width: 50%;
+
+    }
+    .gallery {
+        flex-direction: row;
+
+    }
+    .gallery__two-top {
+        display: flex;
+
+    }
+    .gallery__one {
+        width: 60%;
+
+    }
+    .gallery__two {
+        width: 40%;
+    }
+    .gallery__one-right {
+        width: 70%;
+
+    }
+    .gallery__one-left {
+        width: 34%;
+        
+    }
+    .gallery__img--xl {
+        aspect-ratio: 1.2 / 1;
+    }
+    .footer {
+        padding-left: 45px;
+        padding-right: 45px;
+    }
+    .footer__subscribe {
+        max-width: 560px;
+    }
+    .footer__nav {
+        max-width: 560px;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .footer__nav-social {
+        flex-direction: column;
+        gap: 28px;
+    }
+    .social__name {
+        display: inline;
+    }
+    
+}
